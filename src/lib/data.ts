@@ -10,7 +10,7 @@ export const siteConfig = {
     github: "https://github.com/zelalem61",
     linkedin: "https://www.linkedin.com/in/zelalem-habtamu-6abab7264/",
     leetcode: "https://leetcode.com/u/zelalem61/",
-    upwork: "https://www.upwork.com/freelancers/backendai",
+    upwork: "",
   },
   hero: {
     headline: "Software engineer",
